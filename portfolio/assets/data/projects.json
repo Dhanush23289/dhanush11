@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Design System Starter",
+    "description": "A lightweight, accessible design system with tokens and components.",
+    "image": "assets/images/project1.svg",
+    "tech": ["TypeScript", "Vite", "Vanilla-Extract"],
+    "demo": "https://example.com/design-system",
+    "repo": "https://github.com/yourname/design-system"
+  },
+  {
+    "title": "Realtime Chat",
+    "description": "Minimal chat app using WebSocket with typing indicators and presence.",
+    "image": "assets/images/project2.svg",
+    "tech": ["React", "Node.js", "WebSocket"],
+    "demo": "https://example.com/chat",
+    "repo": "https://github.com/yourname/chat"
+  },
+  {
+    "title": "Image Optimizer CLI",
+    "description": "CLI to compress and convert images with smart defaults.",
+    "image": "assets/images/project3.svg",
+    "tech": ["Node.js", "Sharp"],
+    "demo": "https://example.com/img-opt",
+    "repo": "https://github.com/yourname/img-optimizer"
+  }
+]

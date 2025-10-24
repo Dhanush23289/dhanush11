@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Personal portfolio website" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <title>Your Name — Portfolio</title>
+
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script>
+      // Inline theme boot for no-flash
+      (function() {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored || (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#home" aria-label="Homepage">Your Name</a>
+        <button id="menu-toggle" class="icon-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="section hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Hi, I'm <span class="accent">Your Name</span></h1>
+            <p class="subtitle">Full‑stack engineer crafting fast, accessible, beautiful web experiences.</p>
+            <div class="cta">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn" href="#contact">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="assets/images/placeholder.svg" alt="Portrait or logo placeholder" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container two-col">
+          <div>
+            <h2>About</h2>
+            <p>
+              I'm a software engineer focused on building delightful, impactful products. I care deeply about
+              performance, accessibility, and clean, maintainable code. I enjoy TypeScript, React, Node.js, and
+              modern CSS.
+            </p>
+            <ul class="tags">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>CSS</li>
+              <li>Accessibility</li>
+              <li>Performance</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Highlights</h3>
+            <ul class="list">
+              <li>Shipped apps to 100k+ monthly users</li>
+              <li>Reduced TTI by 45% with code‑splitting</li>
+              <li>Led migration to TypeScript across teams</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Projects</h2>
+          <div id="projects-grid" class="projects-grid" aria-live="polite">
+            <noscript>
+              <p>Enable JavaScript to load projects.</p>
+            </noscript>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container two-col">
+          <div>
+            <h2>Contact</h2>
+            <p>I'm open to new opportunities and collaborations. Feel free to reach out.</p>
+            <div class="links">
+              <a class="btn primary" href="mailto:you@example.com">Email</a>
+              <a class="btn" href="https://github.com/yourname" target="_blank" rel="noreferrer noopener">GitHub</a>
+              <a class="btn" href="https://www.linkedin.com/in/yourname" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+            </div>
+          </div>
+          <form class="card contact-form" onsubmit="return false" aria-label="Contact form (demo)">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Jane Doe" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="jane@example.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Hello! I'd love to chat about…" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send (demo)</button>
+            <p class="form-note">This demo form doesn't submit. Use the Email button instead.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name. Built with HTML, CSS, and JS.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
