@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A modern, responsive portfolio to showcase projects, experience, and skills." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0ea5e9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0ea5e9" media="(prefers-color-scheme: dark)">
+
+    <title>Your Name — Portfolio</title>
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/img/favicon.svg" />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">⟡</span>
+          <span class="brand-text">Your Name</span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌗</button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section id="hero" class="section hero" aria-label="Hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1>Your Name</h1>
+            <p class="tagline">I build thoughtful, performant web experiences.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-ghost" href="mailto:you@example.com">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-label="Projects">
+        <div class="container">
+          <h2>Selected Projects</h2>
+          <div class="grid projects-grid">
+            <article class="card project">
+              <img src="assets/img/placeholder.svg" alt="Screenshot of Project Alpha" loading="lazy" />
+              <div class="card-body">
+                <h3>Project Alpha</h3>
+                <p>High-performance dashboard with realtime data and offline-first sync.</p>
+                <ul class="tags">
+                  <li>TypeScript</li><li>React</li><li>PWA</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-sm" href="#">Live</a>
+                  <a class="btn btn-sm btn-ghost" href="#">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project">
+              <img src="assets/img/placeholder.svg" alt="Screenshot of Project Beta" loading="lazy" />
+              <div class="card-body">
+                <h3>Project Beta</h3>
+                <p>Computer vision pipeline deployed on edge devices at scale.</p>
+                <ul class="tags">
+                  <li>Python</li><li>ONNX</li><li>gRPC</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-sm" href="#">Live</a>
+                  <a class="btn btn-sm btn-ghost" href="#">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project">
+              <img src="assets/img/placeholder.svg" alt="Screenshot of Project Gamma" loading="lazy" />
+              <div class="card-body">
+                <h3>Project Gamma</h3>
+                <p>Streaming analytics platform with sub-second query latency.</p>
+                <ul class="tags">
+                  <li>Go</li><li>Postgres</li><li>Kafka</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-sm" href="#">Live</a>
+                  <a class="btn btn-sm btn-ghost" href="#">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-label="About">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+            I'm a software engineer focused on crafting reliable systems and delightful user interfaces. I care deeply about accessibility, performance, and maintainable code.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-label="Skills">
+        <div class="container">
+          <h2>Skills</h2>
+          <ul class="tags tags-lg">
+            <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Node.js</li>
+            <li>Python</li><li>Go</li><li>SQL</li><li>Docker</li>
+            <li>AWS</li><li>CI/CD</li><li>Testing</li><li>Accessibility</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-label="Experience">
+        <div class="container">
+          <h2>Experience</h2>
+          <ol class="timeline">
+            <li>
+              <div class="timeline-point" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3>Senior Software Engineer · Company One</h3>
+                <p class="muted">2023 — Present</p>
+                <p>Led migration to modern front-end architecture, improving performance by 35%.</p>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-point" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3>Software Engineer · Company Two</h3>
+                <p class="muted">2020 — 2023</p>
+                <p>Built data-intensive features and introduced end-to-end testing practices.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-label="Contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <form id="contact-form" class="contact-form">
+            <div class="grid form-grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+            </div>
+            <label class="block">
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send</button>
+              <a class="btn btn-ghost" href="mailto:you@example.com">Email directly</a>
+            </div>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span id="year"></span> Your Name</p>
+        <ul class="social">
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
